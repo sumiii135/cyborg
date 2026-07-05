@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyborg Landing Page</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron',sans-serif;
+}
+
+body{
+background:#050816;
+color:#fff;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.5);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00f7ff;
+text-shadow:0 0 20px #00f7ff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:30px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00f7ff;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:
+linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:60px;
+color:#00f7ff;
+text-shadow:0 0 25px #00f7ff;
+}
+
+.hero p{
+margin:20px 0;
+font-size:18px;
+color:#ccc;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#00f7ff;
+color:#000;
+font-weight:bold;
+text-decoration:none;
+border-radius:40px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 25px #00f7ff;
+}
+
+section{
+padding:100px 10%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#00f7ff;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+padding:30px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px cyan;
+}
+
+.card h3{
+margin-bottom:15px;
+color:#00f7ff;
+}
+
+.stats{
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+text-align:center;
+}
+
+.stat h2{
+font-size:50px;
+color:#00f7ff;
+}
+
+.contact{
+text-align:center;
+}
+
+input,textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+background:#111;
+color:white;
+}
+
+button{
+padding:15px 35px;
+border:none;
+border-radius:30px;
+background:#00f7ff;
+font-weight:bold;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#000;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:40px;
+}
+nav{
+display:none;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">CYBORG</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#features">Features</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>WELCOME TO SUMIT SITE</h1>
+
+<p>Experience AI, Robotics and Cyber Technology.</p>
+
+<a href="#features" class="btn">Explore Now</a>
+
+</div>
+
+</section>
+
+<section id="features">
+
+<h2 class="title">Features</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🤖 AI Intelligence</h3>
+<p>Powerful AI systems designed for futuristic experiences.</p>
+</div>
+
+<div class="card">
+<h3>⚡ Robotics</h3>
+<p>Advanced robotic automation for modern industries.</p>
+</div>
+
+<div class="card">
+<h3>🧠 Neural Network</h3>
+<p>Human and machine connection through smart technology.</p>
+</div>
+
+<div class="card">
+<h3>🔒 Cyber Security</h3>
+<p>Protecting the digital frontier with advanced security protocols.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Cyborg</h2>
+
+<p style="text-align:center;font-size:18px;line-height:2;">
+The future belongs to intelligent machines. Our Cyborg platform
+combines Artificial Intelligence, Robotics and Cyber Security
+to create a smarter tomorrow.
+</p>
+
+</section>
+
+<section>
+
+<h2 class="title">Our Stats</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h2 id="num1">0</h2>
+<p>Projects</p>
+</div>
+
+<div class="stat">
+<h2 id="num2">0</h2>
+<p>Clients</p>
+</div>
+
+<div class="stat">
+<h2 id="num3">0</h2>
+<p>AI Models</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="contact">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button>Send Message</button>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 CYBORG | Designed with ❤️
+
+</footer>
+
+<script>
+
+function counter(id,end){
+
+let count=0;
+
+let speed=setInterval(function(){
+
+count++;
+
+document.getElementById(id).innerHTML=count;
+
+if(count==end){
+
+clearInterval(speed);
+
+}
+
+},20);
+
+}
+
+counter("num1",150);
+counter("num2",80);
+counter("num3",25);
+
+</script>
+
+</body>
+</html>
